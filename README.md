@@ -164,6 +164,31 @@ I'm a passionate Computer Science and Engineering student interested in building
 <td width="50%" valign="top">
 
 <h3>
+<a href="https://github.com/nava-07/ResQ">🚀 ResQ</a>
+</h3>
+
+<p>ResQ is an intelligent disaster response and rescue coordination platform that connects citizens, volunteers and professional rescue teams through real-time SOS alerts, GPS-based incident tracking, interactive disaster maps and centralized emergency management. Built with the MERN stack and Socket.IO with planned AI-powered triage and disaster</p>
+
+<p>
+<strong>Language:</strong> TypeScript
+</p>
+
+<p>
+⭐ <strong>0 Stars</strong>
+&nbsp; · &nbsp;
+🍴 <strong>0 Forks</strong>
+</p>
+
+<p>
+<a href="https://github.com/nava-07/ResQ">View Project →</a>
+</p>
+
+</td>
+
+
+<td width="50%" valign="top">
+
+<h3>
 <a href="https://github.com/nava-07/apnoai-task-1-navaneeth">🚀 apnoai-task-1-navaneeth</a>
 </h3>
 
@@ -185,6 +210,10 @@ I'm a passionate Computer Science and Engineering student interested in building
 
 </td>
 
+</tr>
+
+
+<tr>
 
 <td width="50%" valign="top">
 
@@ -210,10 +239,6 @@ I'm a passionate Computer Science and Engineering student interested in building
 
 </td>
 
-</tr>
-
-
-<tr>
 
 <td width="50%" valign="top">
 
@@ -239,6 +264,10 @@ I'm a passionate Computer Science and Engineering student interested in building
 
 </td>
 
+</tr>
+
+
+<tr>
 
 <td width="50%" valign="top">
 
@@ -264,10 +293,6 @@ I'm a passionate Computer Science and Engineering student interested in building
 
 </td>
 
-</tr>
-
-
-<tr>
 
 <td width="50%" valign="top">
 
@@ -293,6 +318,10 @@ I'm a passionate Computer Science and Engineering student interested in building
 
 </td>
 
+</tr>
+
+
+<tr>
 
 <td width="50%" valign="top">
 
@@ -318,10 +347,6 @@ I'm a passionate Computer Science and Engineering student interested in building
 
 </td>
 
-</tr>
-
-
-<tr>
 
 <td width="50%" valign="top">
 
@@ -347,6 +372,10 @@ I'm a passionate Computer Science and Engineering student interested in building
 
 </td>
 
+</tr>
+
+
+<tr>
 
 <td width="50%" valign="top">
 
@@ -372,10 +401,6 @@ I'm a passionate Computer Science and Engineering student interested in building
 
 </td>
 
-</tr>
-
-
-<tr>
 
 <td width="50%" valign="top">
 
@@ -401,6 +426,10 @@ I'm a passionate Computer Science and Engineering student interested in building
 
 </td>
 
+</tr>
+
+
+<tr>
 
 <td width="50%" valign="top">
 
@@ -422,35 +451,6 @@ I'm a passionate Computer Science and Engineering student interested in building
 
 <p>
 <a href="https://github.com/nava-07/RepoPilot-Ai">View Project →</a>
-</p>
-
-</td>
-
-</tr>
-
-
-<tr>
-
-<td width="50%" valign="top">
-
-<h3>
-<a href="https://github.com/nava-07/ResQ">🚀 ResQ</a>
-</h3>
-
-<p>ResQ is an intelligent disaster response and rescue coordination platform that connects citizens, volunteers and professional rescue teams through real-time SOS alerts, GPS-based incident tracking, interactive disaster maps and centralized emergency management. Built with the MERN stack and Socket.IO with planned AI-powered triage and disaster</p>
-
-<p>
-<strong>Language:</strong> JavaScript
-</p>
-
-<p>
-⭐ <strong>0 Stars</strong>
-&nbsp; · &nbsp;
-🍴 <strong>0 Forks</strong>
-</p>
-
-<p>
-<a href="https://github.com/nava-07/ResQ">View Project →</a>
 </p>
 
 </td>
